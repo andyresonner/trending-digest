@@ -4,7 +4,7 @@ Weekly GitHub-Actions workflow that publishes a digest of the top-trending Pytho
 
 ## Top 3 Python repos this week
 <!-- trending:start -->
-1. [ItsNotRexed/Leonida](https://github.com/ItsNotRexed/Leonida) – ⭐ 27,909
-2. [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) – ⭐ 2,291
-3. [R0Y00/Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) – ⭐ 1,457
+1. [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) – ⭐ 3,207
+2. [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) – ⭐ 1,981
+3. [oatraven/pro-tools-audio-x64](https://github.com/oatraven/pro-tools-audio-x64) – ⭐ 731
 <!-- trending:end -->
